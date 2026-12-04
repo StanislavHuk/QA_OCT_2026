@@ -36,7 +36,6 @@ public class Main {
        System.out.println(android2.color.equals(apple.color));
        System.out.println(android2.model.equals(apple.model));
        System.out.println(android2.hashCode());
-       System.out.println(apple.hashCode());
        System.out.println(android2.hashCode());
        System.out.println("================================");
     }
